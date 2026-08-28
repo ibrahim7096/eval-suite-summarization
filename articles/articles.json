@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "City Council Approves New Bike Lane Network",
+    "text": "The city council voted 7-2 on Tuesday to approve a $12 million plan to build 40 kilometers of protected bike lanes across downtown over the next three years. Council member Sara Ahmed, who championed the plan, said it would cut car traffic by an estimated 8 percent in the city center. Local business owners raised concerns about lost parking spots, but a survey of 500 residents found 68 percent supported the project. Construction on the first 10-kilometer segment is set to begin in March next year."
+  },
+  {
+    "id": 2,
+    "title": "Regional Airline Adds Three New Routes",
+    "text": "SkyLink Airlines announced Wednesday it will launch three new routes connecting Lahore, Multan, and Peshawar starting next month, adding roughly 15,000 seats per week to its network. CEO Bilal Farooq said the expansion follows a 22 percent rise in domestic travel demand over the past year. Ticket prices for the new routes will start at 8,500 rupees one-way. The airline also plans to add two more aircraft to its fleet by the end of the year to support the growth."
+  },
+  {
+    "id": 3,
+    "title": "University Lab Develops Faster Battery Charging Method",
+    "text": "Researchers at Redwood University published a study this week describing a new lithium-ion battery design that charges to 80 percent capacity in just 9 minutes, compared to roughly 30 minutes for standard fast-charging batteries. Lead researcher Dr. Elena Voss said the method relies on a modified electrode coating that reduces heat buildup during charging. The team tested the design across 2,000 charge cycles with no significant loss in battery lifespan. The technology is not yet available commercially, and the researchers estimate it could reach consumer devices within four to five years."
+  },
+  {
+    "id": 4,
+    "title": "Local Farmers Report Strong Wheat Harvest",
+    "text": "Farmers in the Punjab region reported a wheat harvest roughly 14 percent higher than last year, according to figures released by the provincial agriculture department on Monday. Officials credited favorable rainfall in February and March along with wider adoption of drought-resistant seed varieties. Total output reached an estimated 21 million tons. Despite the strong harvest, some farmers said rising fertilizer costs, up nearly 30 percent since last season, cut into their overall profits. The department said it is reviewing subsidy programs for the next planting cycle."
+  },
+  {
+    "id": 5,
+    "title": "Streaming Service Reaches 50 Million Subscribers",
+    "text": "video streaming platform WatchWave announced Thursday that it has surpassed 50 million paying subscribers worldwide, a 19 percent increase from the same period last year. The company attributed the growth to its expansion into eight new countries and a slate of original shows released this year. WatchWave's stock rose 6 percent following the announcement. Competitors have responded by lowering prices, and analysts expect the streaming market to remain highly competitive heading into next year."
+  },
+  {
+    "id": 6,
+    "title": "New Public Library Branch Opens Downtown",
+    "text": "The city's newest public library branch opened its doors Saturday in the downtown arts district, featuring a 500-seat reading hall, a children's section, and a makerspace with 3D printers and sewing machines. The $4.5 million facility was funded largely through a combination of city funds and private donations. Head librarian Maria Chen said the branch expects to serve around 3,000 visitors per week based on early turnout. The library will also offer free coding and language classes starting next month."
+  },
+  {
+    "id": 7,
+    "title": "Marathon Sees Record Number of Participants",
+    "text": "This year's city marathon drew 28,000 runners, the largest field in the event's 15-year history, organizers said Sunday. The winner, Kenyan runner Joseph Kiptoo, finished the 42-kilometer course in 2 hours and 6 minutes, setting a new course record. Organizers said the event raised over 3 million rupees for local children's hospitals through runner donations. Road closures affected traffic across the city for roughly six hours, and organizers are already planning for an even larger field next year."
+  },
+  {
+    "id": 8,
+    "title": "Tech Company Cuts 1,200 Jobs Amid Restructuring",
+    "text": "software firm NexaCore announced Tuesday it will cut about 1,200 jobs, or 9 percent of its global workforce, as part of a restructuring plan aimed at focusing resources on its cloud computing division. CEO Priya Raman said the company will offer severance packages averaging three months' pay to affected employees. NexaCore's shares rose 4 percent after the announcement, as investors responded positively to the cost-cutting move. The layoffs will affect offices in five countries and are expected to be completed within the next two months."
+  },
+  {
+    "id": 9,
+    "title": "Coastal Town Invests in Flood Barriers",
+    "text": "The coastal town of Rivermouth approved a 6 million dollar project on Friday to build a series of flood barriers along its harbor, following two major flooding events in the past three years. Mayor Tom Reyes said the barriers are designed to withstand storm surges up to 2.5 meters, based on updated climate projections. Construction will take an estimated 18 months and will be funded partly through a national infrastructure grant. Some residents expressed concern about disruption to the harbor's fishing industry during construction."
+  },
+  {
+    "id": 10,
+    "title": "Startup Raises $30 Million for AI Farming Tools",
+    "text": "Agricultural technology startup GrowSense raised 30 million dollars in a funding round led by Green Ventures, the company announced Monday. GrowSense makes sensor-based tools that use AI to predict crop yields and detect early signs of plant disease, claiming to reduce water usage by up to 25 percent for farms using its system. Co-founder Amir Khalid said the funds will be used to expand into three new countries and double the size of the engineering team by next year. The company currently serves around 4,000 farms globally."
+  }
+]

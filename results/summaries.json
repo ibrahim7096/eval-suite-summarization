@@ -1,0 +1,362 @@
+[
+  {
+    "article_id": 1,
+    "article_title": "City Council Approves New Bike Lane Network",
+    "article_text": "The city council voted 7-2 on Tuesday to approve a $12 million plan to build 40 kilometers of protected bike lanes across downtown over the next three years. Council member Sara Ahmed, who championed the plan, said it would cut car traffic by an estimated 8 percent in the city center. Local business owners raised concerns about lost parking spots, but a survey of 500 residents found 68 percent supported the project. Construction on the first 10-kilometer segment is set to begin in March next year.",
+    "model": "GPT-OSS 120B",
+    "summary": "The city council approved a $12\u202fmillion plan to build 40\u202fkm of protected bike lanes across downtown over the next three years, passing the measure 7\u20112. Council member Sara Ahmed, who championed the plan, said it would cut car traffic in the city centre by an estimated 8\u202fpercent, while local business owners voiced concerns about lost parking spots. A survey of 500 residents found 68\u202fpercent support the project, and construction on the first 10\u2011km segment is scheduled to begin in March next year.",
+    "latency_seconds": 0.93,
+    "error": null
+  },
+  {
+    "article_id": 1,
+    "article_title": "City Council Approves New Bike Lane Network",
+    "article_text": "The city council voted 7-2 on Tuesday to approve a $12 million plan to build 40 kilometers of protected bike lanes across downtown over the next three years. Council member Sara Ahmed, who championed the plan, said it would cut car traffic by an estimated 8 percent in the city center. Local business owners raised concerns about lost parking spots, but a survey of 500 residents found 68 percent supported the project. Construction on the first 10-kilometer segment is set to begin in March next year.",
+    "model": "GPT-OSS 20B",
+    "summary": "The city council approved a $12\u202fmillion plan to build 40\u202fkilometers of protected bike lanes in downtown over the next",
+    "latency_seconds": 0.5,
+    "error": null
+  },
+  {
+    "article_id": 1,
+    "article_title": "City Council Approves New Bike Lane Network",
+    "article_text": "The city council voted 7-2 on Tuesday to approve a $12 million plan to build 40 kilometers of protected bike lanes across downtown over the next three years. Council member Sara Ahmed, who championed the plan, said it would cut car traffic by an estimated 8 percent in the city center. Local business owners raised concerns about lost parking spots, but a survey of 500 residents found 68 percent supported the project. Construction on the first 10-kilometer segment is set to begin in March next year.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** \"The city council voted 7-2 on Tuesday to approve a $12 million plan to build 40 kilometers of protected bike lanes across downtown over the next three years. Council member Sara Ahmed, who championed the plan, said it would cut car traffic by an estimated 8 percent in the city center. Local business owners raised concerns about lost parking spots, but a survey of 500 residents found 68 percent supported the project. Construction on the first 10-kilometer segment is set to begin in March next year.\"\n\n2.  **Extract Key Facts from Article:**\n   - City council voted 7-2 to approve a $12 million plan.\n   - Plan: build 40 km of protected bike lanes downtown over 3 years.\n   - Championed by Council member Sara Ahmed.\n   - Expected to cut car traffic by 8% in city center.\n   - Local business owners concerned about lost parking.\n   - Survey of 500 residents: 68",
+    "latency_seconds": 0.7,
+    "error": null
+  },
+  {
+    "article_id": 1,
+    "article_title": "City Council Approves New Bike Lane Network",
+    "article_text": "The city council voted 7-2 on Tuesday to approve a $12 million plan to build 40 kilometers of protected bike lanes across downtown over the next three years. Council member Sara Ahmed, who championed the plan, said it would cut car traffic by an estimated 8 percent in the city center. Local business owners raised concerns about lost parking spots, but a survey of 500 residents found 68 percent supported the project. Construction on the first 10-kilometer segment is set to begin in March next year.",
+    "model": "Qwen3.8 27B",
+    "summary": "The city council voted 7-2 to approve a $12 million plan for constructing 40 kilometers of protected bike lanes in downtown over the next three years. Although local business owners expressed concerns about lost parking, a survey of 500 residents showed 68 percent support for the project, which council member Sara Ahmed stated would reduce car traffic by an estimated 8 percent. Construction on the initial 10-kilometer segment is scheduled to start in March next year.",
+    "latency_seconds": 0.51,
+    "error": null
+  },
+  {
+    "article_id": 2,
+    "article_title": "Regional Airline Adds Three New Routes",
+    "article_text": "SkyLink Airlines announced Wednesday it will launch three new routes connecting Lahore, Multan, and Peshawar starting next month, adding roughly 15,000 seats per week to its network. CEO Bilal Farooq said the expansion follows a 22 percent rise in domestic travel demand over the past year. Ticket prices for the new routes will start at 8,500 rupees one-way. The airline also plans to add two more aircraft to its fleet by the end of the year to support the growth.",
+    "model": "GPT-OSS 120B",
+    "summary": "SkyLink Airlines announced Wednesday it will launch three new routes connecting Lahore, Multan and Peshawar starting next month, adding roughly 15,000 seats per week to its network. CEO Bilal\u202fFarooq said the expansion follows a 22\u202fpercent rise in domestic travel demand over the past year. Ticket prices",
+    "latency_seconds": 1.0,
+    "error": null
+  },
+  {
+    "article_id": 2,
+    "article_title": "Regional Airline Adds Three New Routes",
+    "article_text": "SkyLink Airlines announced Wednesday it will launch three new routes connecting Lahore, Multan, and Peshawar starting next month, adding roughly 15,000 seats per week to its network. CEO Bilal Farooq said the expansion follows a 22 percent rise in domestic travel demand over the past year. Ticket prices for the new routes will start at 8,500 rupees one-way. The airline also plans to add two more aircraft to its fleet by the end of the year to support the growth.",
+    "model": "GPT-OSS 20B",
+    "summary": "SkyLink Airlines announced it will launch three new routes connecting Lahore, Multan",
+    "latency_seconds": 0.76,
+    "error": null
+  },
+  {
+    "article_id": 2,
+    "article_title": "Regional Airline Adds Three New Routes",
+    "article_text": "SkyLink Airlines announced Wednesday it will launch three new routes connecting Lahore, Multan, and Peshawar starting next month, adding roughly 15,000 seats per week to its network. CEO Bilal Farooq said the expansion follows a 22 percent rise in domestic travel demand over the past year. Ticket prices for the new routes will start at 8,500 rupees one-way. The airline also plans to add two more aircraft to its fleet by the end of the year to support the growth.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** \"SkyLink Airlines announced Wednesday it will launch three new routes connecting Lahore, Multan, and Peshawar starting next month, adding roughly 15,000 seats per week to its network. CEO Bilal Farooq said the expansion follows a 22 percent rise in domestic travel demand over the past year. Ticket prices for the new routes will start at 8,500 rupees one-way. The airline also plans to add two more aircraft to its fleet by the end of the year to support the growth.\"\n\n2.  **Extract Key Facts from Article:**\n   - SkyLink Airlines will launch three new routes connecting Lahore, Multan, and Peshawar next month.\n   - This adds roughly 15,000 seats per week to its network.\n   - The expansion follows a 22% rise in domestic travel demand over the past year.\n   - Ticket prices start at 8,500 rupees one-way.\n   - The airline plans to add two",
+    "latency_seconds": 0.67,
+    "error": null
+  },
+  {
+    "article_id": 2,
+    "article_title": "Regional Airline Adds Three New Routes",
+    "article_text": "SkyLink Airlines announced Wednesday it will launch three new routes connecting Lahore, Multan, and Peshawar starting next month, adding roughly 15,000 seats per week to its network. CEO Bilal Farooq said the expansion follows a 22 percent rise in domestic travel demand over the past year. Ticket prices for the new routes will start at 8,500 rupees one-way. The airline also plans to add two more aircraft to its fleet by the end of the year to support the growth.",
+    "model": "Qwen3.8 27B",
+    "summary": "SkyLink Airlines will launch three new routes connecting Lahore, Multan, and Peshawar next month, adding approximately 15,000 seats per week to its network. CEO Bilal Farooq attributed this expansion to a 22 percent increase in domestic travel demand over the past year, with ticket prices starting at 8,500 rupees one-way. To support this growth, the airline plans to add two more aircraft to its fleet by the end of the year.",
+    "latency_seconds": 0.56,
+    "error": null
+  },
+  {
+    "article_id": 3,
+    "article_title": "University Lab Develops Faster Battery Charging Method",
+    "article_text": "Researchers at Redwood University published a study this week describing a new lithium-ion battery design that charges to 80 percent capacity in just 9 minutes, compared to roughly 30 minutes for standard fast-charging batteries. Lead researcher Dr. Elena Voss said the method relies on a modified electrode coating that reduces heat buildup during charging. The team tested the design across 2,000 charge cycles with no significant loss in battery lifespan. The technology is not yet available commercially, and the researchers estimate it could reach consumer devices within four to five years.",
+    "model": "GPT-OSS 120B",
+    "summary": "Researchers at Redwood University published a study describing a lithium\u2011ion battery design that reaches 80\u202fpercent capacity in nine minutes, compared with roughly thirty minutes for standard fast\u2011charging batteries. Lead researcher Dr. Elena Voss said the method uses a modified electrode coating that reduces heat buildup during charging, and the team tested the design over 2,000 charge cycles without a significant loss in battery lifespan. The technology is not yet commercially available, and the researchers estimate it could appear in consumer devices within four to five years.",
+    "latency_seconds": 0.84,
+    "error": null
+  },
+  {
+    "article_id": 3,
+    "article_title": "University Lab Develops Faster Battery Charging Method",
+    "article_text": "Researchers at Redwood University published a study this week describing a new lithium-ion battery design that charges to 80 percent capacity in just 9 minutes, compared to roughly 30 minutes for standard fast-charging batteries. Lead researcher Dr. Elena Voss said the method relies on a modified electrode coating that reduces heat buildup during charging. The team tested the design across 2,000 charge cycles with no significant loss in battery lifespan. The technology is not yet available commercially, and the researchers estimate it could reach consumer devices within four to five years.",
+    "model": "GPT-OSS 20B",
+    "summary": "Researchers at Redwood University published a study describing a new lithium\u2011ion battery design that charges to 80\u202f% capacity in 9\u202fminutes, compared to",
+    "latency_seconds": 0.67,
+    "error": null
+  },
+  {
+    "article_id": 3,
+    "article_title": "University Lab Develops Faster Battery Charging Method",
+    "article_text": "Researchers at Redwood University published a study this week describing a new lithium-ion battery design that charges to 80 percent capacity in just 9 minutes, compared to roughly 30 minutes for standard fast-charging batteries. Lead researcher Dr. Elena Voss said the method relies on a modified electrode coating that reduces heat buildup during charging. The team tested the design across 2,000 charge cycles with no significant loss in battery lifespan. The technology is not yet available commercially, and the researchers estimate it could reach consumer devices within four to five years.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** Describes a new lithium-ion battery design from Redwood University that charges to 80% in 9 minutes (vs 30 mins standard), uses a modified electrode coating to reduce heat, tested over 2,000 cycles with no significant lifespan loss, not commercially available yet, estimated to reach consumers in 4-5 years.\n\n2.  **Identify Key Facts in Article:**\n   - Researchers at Redwood University developed a new lithium-ion battery design.\n   - It charges to 80% capacity in 9 minutes, compared to 30 minutes for standard fast-charging batteries.\n   - The design uses a modified electrode coating to reduce heat buildup.\n   - Testing over 2,000 charge cycles showed no significant loss in battery lifespan.\n   - The technology is not yet commercially available.\n   - Researchers estimate it could reach consumer devices in four to five years.\n\n3.  **Draft Summary (aiming for exactly 3 sentences, only facts):**\n   Researchers at Red",
+    "latency_seconds": 0.69,
+    "error": null
+  },
+  {
+    "article_id": 3,
+    "article_title": "University Lab Develops Faster Battery Charging Method",
+    "article_text": "Researchers at Redwood University published a study this week describing a new lithium-ion battery design that charges to 80 percent capacity in just 9 minutes, compared to roughly 30 minutes for standard fast-charging batteries. Lead researcher Dr. Elena Voss said the method relies on a modified electrode coating that reduces heat buildup during charging. The team tested the design across 2,000 charge cycles with no significant loss in battery lifespan. The technology is not yet available commercially, and the researchers estimate it could reach consumer devices within four to five years.",
+    "model": "Qwen3.8 27B",
+    "summary": "Researchers at Redwood University developed a new lithium-ion battery design that charges to 80 percent capacity in nine minutes by using a modified electrode coating to reduce heat buildup. The team confirmed the design's durability through 2,000 charge cycles, noting no significant loss in battery lifespan. Although the technology is not yet commercially available, researchers estimate it could reach consumer devices within four to five years.",
+    "latency_seconds": 0.47,
+    "error": null
+  },
+  {
+    "article_id": 4,
+    "article_title": "Local Farmers Report Strong Wheat Harvest",
+    "article_text": "Farmers in the Punjab region reported a wheat harvest roughly 14 percent higher than last year, according to figures released by the provincial agriculture department on Monday. Officials credited favorable rainfall in February and March along with wider adoption of drought-resistant seed varieties. Total output reached an estimated 21 million tons. Despite the strong harvest, some farmers said rising fertilizer costs, up nearly 30 percent since last season, cut into their overall profits. The department said it is reviewing subsidy programs for the next planting cycle.",
+    "model": "GPT-OSS 120B",
+    "summary": "The Punjab provincial agriculture department reported that the wheat harvest this year was about 14\u202fpercent higher than last year, reaching an estimated 21\u202fmillion tons. Officials attributed the increase to favorable rainfall in February and March and the wider use of drought\u2011resistant seed varieties, although farmers noted that fertilizer prices had risen nearly 30\u202fpercent since the previous season, reducing their profits. The department said it is reviewing subsidy programs for the next planting cycle.",
+    "latency_seconds": 0.68,
+    "error": null
+  },
+  {
+    "article_id": 4,
+    "article_title": "Local Farmers Report Strong Wheat Harvest",
+    "article_text": "Farmers in the Punjab region reported a wheat harvest roughly 14 percent higher than last year, according to figures released by the provincial agriculture department on Monday. Officials credited favorable rainfall in February and March along with wider adoption of drought-resistant seed varieties. Total output reached an estimated 21 million tons. Despite the strong harvest, some farmers said rising fertilizer costs, up nearly 30 percent since last season, cut into their overall profits. The department said it is reviewing subsidy programs for the next planting cycle.",
+    "model": "GPT-OSS 20B",
+    "summary": "Punjab farmers reported a wheat harvest about 14\u202f% higher than last year, with total output estimated at 21\u202fmillion tons, according to figures released by the provincial agriculture department on Monday. Officials attributed the increase to favorable February and March rainfall and wider use of drought\u2011resistant seed varieties. Despite the higher yield, some farmers said rising fertilizer costs, up nearly 30\u202f% since last season, reduced their profits, and the department is reviewing subsidy programs for the next planting cycle.",
+    "latency_seconds": 0.72,
+    "error": null
+  },
+  {
+    "article_id": 4,
+    "article_title": "Local Farmers Report Strong Wheat Harvest",
+    "article_text": "Farmers in the Punjab region reported a wheat harvest roughly 14 percent higher than last year, according to figures released by the provincial agriculture department on Monday. Officials credited favorable rainfall in February and March along with wider adoption of drought-resistant seed varieties. Total output reached an estimated 21 million tons. Despite the strong harvest, some farmers said rising fertilizer costs, up nearly 30 percent since last season, cut into their overall profits. The department said it is reviewing subsidy programs for the next planting cycle.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** \n     - Farmers in Punjab reported wheat harvest ~14% higher than last year.\n     - Figures released by provincial agriculture department on Monday.\n     - Officials credited favorable rainfall in Feb/March and wider adoption of drought-resistant seeds.\n     - Total output: ~21 million tons.\n     - Despite strong harvest, rising fertilizer costs (~30% increase since last season) cut into profits.\n     - Department is reviewing subsidy programs for next planting cycle.\n\n2.  **Identify Key Facts:**\n   - Punjab's wheat harvest increased by about 14% to an estimated 21 million tons.\n   - Officials attribute the increase to favorable spring rainfall and the use of drought-resistant seeds.\n   - Rising fertilizer costs have reduced farmer profits, prompting the agriculture department to review subsidy programs for the next season.\n\n3.  **Draft Summary (aiming for exactly 3 sentences):**\n   Punjab's wheat harvest increased by approximately 14 percent to an estimated 21 million tons, according to the provincial",
+    "latency_seconds": 0.68,
+    "error": null
+  },
+  {
+    "article_id": 4,
+    "article_title": "Local Farmers Report Strong Wheat Harvest",
+    "article_text": "Farmers in the Punjab region reported a wheat harvest roughly 14 percent higher than last year, according to figures released by the provincial agriculture department on Monday. Officials credited favorable rainfall in February and March along with wider adoption of drought-resistant seed varieties. Total output reached an estimated 21 million tons. Despite the strong harvest, some farmers said rising fertilizer costs, up nearly 30 percent since last season, cut into their overall profits. The department said it is reviewing subsidy programs for the next planting cycle.",
+    "model": "Qwen3.8 27B",
+    "summary": "Farmers in the Punjab region reported a wheat harvest of approximately 21 million tons, which is 14 percent higher than last year due to favorable rainfall and the use of drought-resistant seeds. Despite this increase in production, rising fertilizer costs of nearly 30 percent reduced farmers' overall profits. In response, the provincial agriculture department announced it is reviewing subsidy programs for the next planting cycle.",
+    "latency_seconds": 0.47,
+    "error": null
+  },
+  {
+    "article_id": 5,
+    "article_title": "Streaming Service Reaches 50 Million Subscribers",
+    "article_text": "video streaming platform WatchWave announced Thursday that it has surpassed 50 million paying subscribers worldwide, a 19 percent increase from the same period last year. The company attributed the growth to its expansion into eight new countries and a slate of original shows released this year. WatchWave's stock rose 6 percent following the announcement. Competitors have responded by lowering prices, and analysts expect the streaming market to remain highly competitive heading into next year.",
+    "model": "GPT-OSS 120B",
+    "summary": "WatchWave announced on Thursday that it now has more than 50\u202fmillion paying subscribers worldwide, a 19\u202fpercent increase from the same period last year. The company said the growth was driven by its expansion into eight new countries and a slate of original shows released this year. After the announcement, WatchWave\u2019s stock rose 6\u202fpercent, competitors lowered prices, and analysts expect the streaming market to remain highly competitive heading into next year.",
+    "latency_seconds": 1.04,
+    "error": null
+  },
+  {
+    "article_id": 5,
+    "article_title": "Streaming Service Reaches 50 Million Subscribers",
+    "article_text": "video streaming platform WatchWave announced Thursday that it has surpassed 50 million paying subscribers worldwide, a 19 percent increase from the same period last year. The company attributed the growth to its expansion into eight new countries and a slate of original shows released this year. WatchWave's stock rose 6 percent following the announcement. Competitors have responded by lowering prices, and analysts expect the streaming market to remain highly competitive heading into next year.",
+    "model": "GPT-OSS 20B",
+    "summary": "WatchWave announced that it has surpassed 50\u202fmillion paying subscribers worldwide, a 19\u202fpercent increase from the same period last year. The company attributed the growth to its expansion into eight new countries and a slate of original shows released this year, and its stock rose 6\u202fpercent after the announcement. Competitors have lowered prices and analysts expect the streaming market to remain",
+    "latency_seconds": 0.74,
+    "error": null
+  },
+  {
+    "article_id": 5,
+    "article_title": "Streaming Service Reaches 50 Million Subscribers",
+    "article_text": "video streaming platform WatchWave announced Thursday that it has surpassed 50 million paying subscribers worldwide, a 19 percent increase from the same period last year. The company attributed the growth to its expansion into eight new countries and a slate of original shows released this year. WatchWave's stock rose 6 percent following the announcement. Competitors have responded by lowering prices, and analysts expect the streaming market to remain highly competitive heading into next year.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article in exactly 3 sentences.\n   - **Constraints:** \n     - Only include facts stated in the article.\n     - Do not add opinions or information not in the text.\n     - Exactly 3 sentences.\n   - **Article Content:**\n     - WatchWave (video streaming platform) announced Thursday it surpassed 50 million paying subscribers worldwide.\n     - This is a 19% increase from the same period last year.\n     - Growth attributed to expansion into eight new countries and a slate of original shows released this year.\n     - WatchWave's stock rose 6% following the announcement.\n     - Competitors responded by lowering prices.\n     - Analysts expect the streaming market to remain highly competitive next year.\n\n2.  **Identify Key Facts:**\n     - WatchWave reached over 50 million global paying subscribers, a 19% year-over-year increase.\n     - The company credited this growth to expanding into eight new countries and releasing new original programming.\n     - Following the announcement, WatchWave's stock increased by 6%, while competitors cut prices amid expectations of continued market competition.\n\n3.  **Draft Summary (aiming for exactly 3 sentences, fact-only, no external info/opinions):**\n     WatchWave announced it has surpassed 5",
+    "latency_seconds": 0.69,
+    "error": null
+  },
+  {
+    "article_id": 5,
+    "article_title": "Streaming Service Reaches 50 Million Subscribers",
+    "article_text": "video streaming platform WatchWave announced Thursday that it has surpassed 50 million paying subscribers worldwide, a 19 percent increase from the same period last year. The company attributed the growth to its expansion into eight new countries and a slate of original shows released this year. WatchWave's stock rose 6 percent following the announcement. Competitors have responded by lowering prices, and analysts expect the streaming market to remain highly competitive heading into next year.",
+    "model": "Qwen3.8 27B",
+    "summary": "WatchWave announced that it has surpassed 50 million paying subscribers worldwide, marking a 19 percent increase from the same period last year. The company attributed this growth to its expansion into eight new countries and the release of new original shows, which also led to a 6 percent rise in its stock. Competitors have responded to the news by lowering prices, and analysts predict the streaming market will remain highly competitive next year.",
+    "latency_seconds": 0.48,
+    "error": null
+  },
+  {
+    "article_id": 6,
+    "article_title": "New Public Library Branch Opens Downtown",
+    "article_text": "The city's newest public library branch opened its doors Saturday in the downtown arts district, featuring a 500-seat reading hall, a children's section, and a makerspace with 3D printers and sewing machines. The $4.5 million facility was funded largely through a combination of city funds and private donations. Head librarian Maria Chen said the branch expects to serve around 3,000 visitors per week based on early turnout. The library will also offer free coding and language classes starting next month.",
+    "model": "GPT-OSS 120B",
+    "summary": "The city's newest public library branch opened Saturday in the downtown arts district, featuring a 500\u2011seat reading hall, a children's section, and a makerspace equipped with 3D printers and sewing machines. The $4.5\u202fmillion facility was funded largely through a combination of city funds and private donations, and head librarian Maria Chen said it is expected to serve about 3,000 visitors per week based on early turnout. The library will also begin offering free coding and language classes next month.",
+    "latency_seconds": 1.03,
+    "error": null
+  },
+  {
+    "article_id": 6,
+    "article_title": "New Public Library Branch Opens Downtown",
+    "article_text": "The city's newest public library branch opened its doors Saturday in the downtown arts district, featuring a 500-seat reading hall, a children's section, and a makerspace with 3D printers and sewing machines. The $4.5 million facility was funded largely through a combination of city funds and private donations. Head librarian Maria Chen said the branch expects to serve around 3,000 visitors per week based on early turnout. The library will also offer free coding and language classes starting next month.",
+    "model": "GPT-OSS 20B",
+    "summary": "The city's newest public library branch opened Saturday in the downtown arts district, featuring a 500\u2011seat reading hall, a children\u2019s section, and a makerspace with",
+    "latency_seconds": 0.81,
+    "error": null
+  },
+  {
+    "article_id": 6,
+    "article_title": "New Public Library Branch Opens Downtown",
+    "article_text": "The city's newest public library branch opened its doors Saturday in the downtown arts district, featuring a 500-seat reading hall, a children's section, and a makerspace with 3D printers and sewing machines. The $4.5 million facility was funded largely through a combination of city funds and private donations. Head librarian Maria Chen said the branch expects to serve around 3,000 visitors per week based on early turnout. The library will also offer free coding and language classes starting next month.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** \"The city's newest public library branch opened its doors Saturday in the downtown arts district, featuring a 500-seat reading hall, a children's section, and a makerspace with 3D printers and sewing machines. The $4.5 million facility was funded largely through a combination of city funds and private donations. Head librarian Maria Chen said the branch expects to serve around 3,000 visitors per week based on early turnout. The library will also offer free coding and language classes starting next month.\"\n\n2.  **Extract Key Facts from Article:**\n   - New public library branch opened Saturday in the downtown arts district.\n   - Features: 500-seat reading hall, children's section, makerspace with 3D printers/sewing machines.\n   - Cost: $4.5 million.\n   - Funding: City funds and private donations.\n   - Expected attendance: ~3,000 visitors per week (per Head Librarian Maria Chen).\n   - Future offerings: Free coding and language classes",
+    "latency_seconds": 0.68,
+    "error": null
+  },
+  {
+    "article_id": 6,
+    "article_title": "New Public Library Branch Opens Downtown",
+    "article_text": "The city's newest public library branch opened its doors Saturday in the downtown arts district, featuring a 500-seat reading hall, a children's section, and a makerspace with 3D printers and sewing machines. The $4.5 million facility was funded largely through a combination of city funds and private donations. Head librarian Maria Chen said the branch expects to serve around 3,000 visitors per week based on early turnout. The library will also offer free coding and language classes starting next month.",
+    "model": "Qwen3.8 27B",
+    "summary": "The city's newest public library branch opened in the downtown arts district, featuring a 500-seat reading hall, a children's section, and a makerspace. The $4.5 million facility was funded by a combination of city funds and private donations. Head librarian Maria Chen expects the branch to serve around 3,000 visitors per week, and it will offer free coding and language classes starting next month.",
+    "latency_seconds": 0.84,
+    "error": null
+  },
+  {
+    "article_id": 7,
+    "article_title": "Marathon Sees Record Number of Participants",
+    "article_text": "This year's city marathon drew 28,000 runners, the largest field in the event's 15-year history, organizers said Sunday. The winner, Kenyan runner Joseph Kiptoo, finished the 42-kilometer course in 2 hours and 6 minutes, setting a new course record. Organizers said the event raised over 3 million rupees for local children's hospitals through runner donations. Road closures affected traffic across the city for roughly six hours, and organizers are already planning for an even larger field next year.",
+    "model": "GPT-OSS 120B",
+    "summary": "The city marathon this year featured 28,000 runners, the largest field in its 15\u2011year history. Kenyan Joseph\u202fKiptoo won, completing the 42\u2011kilometer course in 2\u202fhours\u202f6\u202fminutes and setting a new course record, while the event raised over 3\u202fmillion rupees for local children\u2019s hospitals through runner donations. Road closures caused about six hours of citywide traffic disruption, and organizers are already planning an even larger field for next year.",
+    "latency_seconds": 0.92,
+    "error": null
+  },
+  {
+    "article_id": 7,
+    "article_title": "Marathon Sees Record Number of Participants",
+    "article_text": "This year's city marathon drew 28,000 runners, the largest field in the event's 15-year history, organizers said Sunday. The winner, Kenyan runner Joseph Kiptoo, finished the 42-kilometer course in 2 hours and 6 minutes, setting a new course record. Organizers said the event raised over 3 million rupees for local children's hospitals through runner donations. Road closures affected traffic across the city for roughly six hours, and organizers are already planning for an even larger field next year.",
+    "model": "GPT-OSS 20B",
+    "summary": "This year's city marathon attracted 28,000 runners, the largest field in its 15\u2011year history, according to organizers. Kenyan runner Joseph Kiptoo won the 42\u2011kilometer course in 2 hours and 6 minutes, setting a new course record, and the event raised over 3\u202fmillion rupees for local children\u2019s hospitals through runner donations. Road closures disrupted traffic for about six hours, and organizers are already planning for an even larger field next year.",
+    "latency_seconds": 0.66,
+    "error": null
+  },
+  {
+    "article_id": 7,
+    "article_title": "Marathon Sees Record Number of Participants",
+    "article_text": "This year's city marathon drew 28,000 runners, the largest field in the event's 15-year history, organizers said Sunday. The winner, Kenyan runner Joseph Kiptoo, finished the 42-kilometer course in 2 hours and 6 minutes, setting a new course record. Organizers said the event raised over 3 million rupees for local children's hospitals through runner donations. Road closures affected traffic across the city for roughly six hours, and organizers are already planning for an even larger field next year.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** \n     - 28,000 runners participated (largest field in 15-year history)\n     - Winner: Kenyan runner Joseph Kiptoo\n     - Course: 42-kilometer\n     - Winning time: 2 hours and 6 minutes (new course record)\n     - Raised over 3 million rupees for local children's hospitals via runner donations\n     - Road closures affected traffic for ~6 hours\n     - Organizers planning for larger field next year\n\n2.  **Identify Key Facts:**\n   - Record participation: 28,000 runners (largest in 15 years)\n   - Winner/Record: Joseph Kiptoo (Kenya) won in 2:06, setting a course record\n   - Charity impact: Raised over 3 million rupees for children's hospitals\n   - Other details: 6-hour traffic disruption, plans for larger event next year\n\n3.  **Draft Summary (aiming for exactly 3 sentences,",
+    "latency_seconds": 0.68,
+    "error": null
+  },
+  {
+    "article_id": 7,
+    "article_title": "Marathon Sees Record Number of Participants",
+    "article_text": "This year's city marathon drew 28,000 runners, the largest field in the event's 15-year history, organizers said Sunday. The winner, Kenyan runner Joseph Kiptoo, finished the 42-kilometer course in 2 hours and 6 minutes, setting a new course record. Organizers said the event raised over 3 million rupees for local children's hospitals through runner donations. Road closures affected traffic across the city for roughly six hours, and organizers are already planning for an even larger field next year.",
+    "model": "Qwen3.8 27B",
+    "summary": "The city marathon attracted 28,000 runners, marking the largest participation in the event's 15-year history. Kenyan runner Joseph Kiptoo won the race by setting a new course record with a time of 2 hours and 6 minutes. The event raised over 3 million rupees for local children's hospitals, while road closures impacted city traffic for approximately six hours.",
+    "latency_seconds": 1.46,
+    "error": null
+  },
+  {
+    "article_id": 8,
+    "article_title": "Tech Company Cuts 1,200 Jobs Amid Restructuring",
+    "article_text": "software firm NexaCore announced Tuesday it will cut about 1,200 jobs, or 9 percent of its global workforce, as part of a restructuring plan aimed at focusing resources on its cloud computing division. CEO Priya Raman said the company will offer severance packages averaging three months' pay to affected employees. NexaCore's shares rose 4 percent after the announcement, as investors responded positively to the cost-cutting move. The layoffs will affect offices in five countries and are expected to be completed within the next two months.",
+    "model": "GPT-OSS 120B",
+    "summary": "NexaCore announced it will cut about 1,200 jobs, roughly 9\u202f% of its global workforce, as part of a restructuring plan to focus on its cloud computing division. CEO Priya Raman said the company will provide severance packages averaging three months\u2019 pay, and the layoffs will affect offices in five countries and be completed within two months. Following the announcement, NexaCore\u2019s shares rose 4\u202f% as investors responded positively to the cost\u2011cutting move.",
+    "latency_seconds": 0.94,
+    "error": null
+  },
+  {
+    "article_id": 8,
+    "article_title": "Tech Company Cuts 1,200 Jobs Amid Restructuring",
+    "article_text": "software firm NexaCore announced Tuesday it will cut about 1,200 jobs, or 9 percent of its global workforce, as part of a restructuring plan aimed at focusing resources on its cloud computing division. CEO Priya Raman said the company will offer severance packages averaging three months' pay to affected employees. NexaCore's shares rose 4 percent after the announcement, as investors responded positively to the cost-cutting move. The layoffs will affect offices in five countries and are expected to be completed within the next two months.",
+    "model": "GPT-OSS 20B",
+    "summary": "NexaCore announced it will cut about 1,200 jobs, roughly 9\u202f% of its global workforce, as part of a restructuring plan to focus resources",
+    "latency_seconds": 0.88,
+    "error": null
+  },
+  {
+    "article_id": 8,
+    "article_title": "Tech Company Cuts 1,200 Jobs Amid Restructuring",
+    "article_text": "software firm NexaCore announced Tuesday it will cut about 1,200 jobs, or 9 percent of its global workforce, as part of a restructuring plan aimed at focusing resources on its cloud computing division. CEO Priya Raman said the company will offer severance packages averaging three months' pay to affected employees. NexaCore's shares rose 4 percent after the announcement, as investors responded positively to the cost-cutting move. The layoffs will affect offices in five countries and are expected to be completed within the next two months.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** \"software firm NexaCore announced Tuesday it will cut about 1,200 jobs, or 9 percent of its global workforce, as part of a restructuring plan aimed at focusing resources on its cloud computing division. CEO Priya Raman said the company will offer severance packages averaging three months' pay to affected employees. NexaCore's shares rose 4 percent after the announcement, as investors responded positively to the cost-cutting move. The layoffs will affect offices in five countries and are expected to be completed within the next two months.\"\n\n2.  **Extract Key Facts from Article:**\n   - NexaCore will cut ~1,200 jobs (9% of global workforce).\n   - Reason: Restructuring to focus on cloud computing division.\n   - Severance: Average of 3 months' pay.\n   - Market reaction: Shares rose 4% due to positive investor response.\n   - Scope/Timeline: Affects offices in 5 countries, completion expected within 2 months.\n\n3.",
+    "latency_seconds": 0.68,
+    "error": null
+  },
+  {
+    "article_id": 8,
+    "article_title": "Tech Company Cuts 1,200 Jobs Amid Restructuring",
+    "article_text": "software firm NexaCore announced Tuesday it will cut about 1,200 jobs, or 9 percent of its global workforce, as part of a restructuring plan aimed at focusing resources on its cloud computing division. CEO Priya Raman said the company will offer severance packages averaging three months' pay to affected employees. NexaCore's shares rose 4 percent after the announcement, as investors responded positively to the cost-cutting move. The layoffs will affect offices in five countries and are expected to be completed within the next two months.",
+    "model": "Qwen3.8 27B",
+    "summary": "Software firm NexaCore announced it will cut approximately 1,200 jobs, representing 9 percent of its global workforce, to refocus resources on its cloud computing division. CEO Priya Raman stated that the company will provide severance packages averaging three months' pay to the affected employees. The layoffs, which span offices in five countries and are expected to be completed within two months, resulted in a 4 percent rise in NexaCore's shares.",
+    "latency_seconds": 0.71,
+    "error": null
+  },
+  {
+    "article_id": 9,
+    "article_title": "Coastal Town Invests in Flood Barriers",
+    "article_text": "The coastal town of Rivermouth approved a 6 million dollar project on Friday to build a series of flood barriers along its harbor, following two major flooding events in the past three years. Mayor Tom Reyes said the barriers are designed to withstand storm surges up to 2.5 meters, based on updated climate projections. Construction will take an estimated 18 months and will be funded partly through a national infrastructure grant. Some residents expressed concern about disruption to the harbor's fishing industry during construction.",
+    "model": "GPT-OSS 120B",
+    "summary": "The coastal town of Rivermouth approved a $6\u202fmillion project on Friday to build a series of flood barriers along its harbor after two major flooding events in the past three years. Mayor Tom Reyes said the barriers are designed to withstand storm surges up to 2.5\u202fmeters, based on updated climate projections, and construction is expected to take about 18\u202fmonths, funded partly through a national infrastructure grant. Some residents voiced concern that the construction could disrupt the harbor\u2019s fishing industry.",
+    "latency_seconds": 0.76,
+    "error": null
+  },
+  {
+    "article_id": 9,
+    "article_title": "Coastal Town Invests in Flood Barriers",
+    "article_text": "The coastal town of Rivermouth approved a 6 million dollar project on Friday to build a series of flood barriers along its harbor, following two major flooding events in the past three years. Mayor Tom Reyes said the barriers are designed to withstand storm surges up to 2.5 meters, based on updated climate projections. Construction will take an estimated 18 months and will be funded partly through a national infrastructure grant. Some residents expressed concern about disruption to the harbor's fishing industry during construction.",
+    "model": "GPT-OSS 20B",
+    "summary": "Rivermouth approved a $6\u202fmillion flood\u2011barrier project along its harbor after two major flooding events in the past three years. The barriers are designed to withstand storm surges up to 2.5\u202fmeters, according to updated climate projections cited by Mayor Tom Reyes. Construction is expected to last 18 months, will be partly funded by a national infrastructure grant",
+    "latency_seconds": 0.76,
+    "error": null
+  },
+  {
+    "article_id": 9,
+    "article_title": "Coastal Town Invests in Flood Barriers",
+    "article_text": "The coastal town of Rivermouth approved a 6 million dollar project on Friday to build a series of flood barriers along its harbor, following two major flooding events in the past three years. Mayor Tom Reyes said the barriers are designed to withstand storm surges up to 2.5 meters, based on updated climate projections. Construction will take an estimated 18 months and will be funded partly through a national infrastructure grant. Some residents expressed concern about disruption to the harbor's fishing industry during construction.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** \"The coastal town of Rivermouth approved a 6 million dollar project on Friday to build a series of flood barriers along its harbor, following two major flooding events in the past three years. Mayor Tom Reyes said the barriers are designed to withstand storm surges up to 2.5 meters, based on updated climate projections. Construction will take an estimated 18 months and will be funded partly through a national infrastructure grant. Some residents expressed concern about disruption to the harbor's fishing industry during construction.\"\n\n2.  **Extract Key Facts from Article:**\n   - Rivermouth approved a $6 million project to build flood barriers along its harbor.\n   - This follows two major flooding events in the past three years.\n   - The barriers are designed to withstand storm surges up to 2.5 meters.\n   - Construction will take about 18 months.\n   - Funding is partly from a national infrastructure grant.\n   - Some residents are concerned about disruption to the fishing industry during construction.\n\n3.  **Draft Summary (aiming",
+    "latency_seconds": 0.68,
+    "error": null
+  },
+  {
+    "article_id": 9,
+    "article_title": "Coastal Town Invests in Flood Barriers",
+    "article_text": "The coastal town of Rivermouth approved a 6 million dollar project on Friday to build a series of flood barriers along its harbor, following two major flooding events in the past three years. Mayor Tom Reyes said the barriers are designed to withstand storm surges up to 2.5 meters, based on updated climate projections. Construction will take an estimated 18 months and will be funded partly through a national infrastructure grant. Some residents expressed concern about disruption to the harbor's fishing industry during construction.",
+    "model": "Qwen3.8 27B",
+    "summary": "The coastal town of Rivermouth approved a $6 million project to construct flood barriers along its harbor after experiencing two major flooding events in the last three years. Mayor Tom Reyes stated that the barriers are designed to withstand storm surges up to 2.5 meters, with construction expected to last 18 months and be partially funded by a national infrastructure grant. Some residents have expressed concern that the construction process may disrupt the local fishing industry.",
+    "latency_seconds": 0.74,
+    "error": null
+  },
+  {
+    "article_id": 10,
+    "article_title": "Startup Raises $30 Million for AI Farming Tools",
+    "article_text": "Agricultural technology startup GrowSense raised 30 million dollars in a funding round led by Green Ventures, the company announced Monday. GrowSense makes sensor-based tools that use AI to predict crop yields and detect early signs of plant disease, claiming to reduce water usage by up to 25 percent for farms using its system. Co-founder Amir Khalid said the funds will be used to expand into three new countries and double the size of the engineering team by next year. The company currently serves around 4,000 farms globally.",
+    "model": "GPT-OSS 120B",
+    "summary": "Agricultural technology startup GrowSense announced a $30\u202fmillion funding round led by Green Ventures. The company\u2019s AI\u2011driven, sensor\u2011based tools aim to predict crop yields, detect early plant disease signs, and can reduce water usage by up to 25\u202fpercent for farms using the system. GrowSense plans to use the capital to expand into three new countries and double its engineering team by next year, while currently serving about 4,000 farms worldwide.",
+    "latency_seconds": 0.37,
+    "error": null
+  },
+  {
+    "article_id": 10,
+    "article_title": "Startup Raises $30 Million for AI Farming Tools",
+    "article_text": "Agricultural technology startup GrowSense raised 30 million dollars in a funding round led by Green Ventures, the company announced Monday. GrowSense makes sensor-based tools that use AI to predict crop yields and detect early signs of plant disease, claiming to reduce water usage by up to 25 percent for farms using its system. Co-founder Amir Khalid said the funds will be used to expand into three new countries and double the size of the engineering team by next year. The company currently serves around 4,000 farms globally.",
+    "model": "GPT-OSS 20B",
+    "summary": "GrowSense, an agricultural technology startup, raised $30\u202fmillion in a funding round led by Green Ventures.  \nThe company develops sensor\u2011based AI tools that predict crop yields, detect early plant disease, and claim to reduce water usage by up",
+    "latency_seconds": 0.88,
+    "error": null
+  },
+  {
+    "article_id": 10,
+    "article_title": "Startup Raises $30 Million for AI Farming Tools",
+    "article_text": "Agricultural technology startup GrowSense raised 30 million dollars in a funding round led by Green Ventures, the company announced Monday. GrowSense makes sensor-based tools that use AI to predict crop yields and detect early signs of plant disease, claiming to reduce water usage by up to 25 percent for farms using its system. Co-founder Amir Khalid said the funds will be used to expand into three new countries and double the size of the engineering team by next year. The company currently serves around 4,000 farms globally.",
+    "model": "Qwen3.6 27B",
+    "summary": "<think>\nHere's a thinking process:\n\n1.  **Analyze User Input:**\n   - **Task:** Summarize the provided news article.\n   - **Constraint 1:** Exactly 3 sentences.\n   - **Constraint 2:** Only include facts stated in the article.\n   - **Constraint 3:** Do not add opinions or information not in the text.\n   - **Input Article:** \"Agricultural technology startup GrowSense raised 30 million dollars in a funding round led by Green Ventures, the company announced Monday. GrowSense makes sensor-based tools that use AI to predict crop yields and detect early signs of plant disease, claiming to reduce water usage by up to 25 percent for farms using its system. Co-founder Amir Khalid said the funds will be used to expand into three new countries and double the size of the engineering team by next year. The company currently serves around 4,000 farms globally.\"\n\n2.  **Extract Key Facts from Article:**\n   - GrowSense (agtech startup) raised $30 million.\n   - Funding round led by Green Ventures.\n   - Company announced this on Monday.\n   - Makes AI-powered sensor tools to predict crop yields and detect plant disease.\n   - Claims to reduce water usage by up to 25%.\n   - Co-founder Amir Khalid stated funds will expand into three new countries and double the engineering team by next year.",
+    "latency_seconds": 0.68,
+    "error": null
+  },
+  {
+    "article_id": 10,
+    "article_title": "Startup Raises $30 Million for AI Farming Tools",
+    "article_text": "Agricultural technology startup GrowSense raised 30 million dollars in a funding round led by Green Ventures, the company announced Monday. GrowSense makes sensor-based tools that use AI to predict crop yields and detect early signs of plant disease, claiming to reduce water usage by up to 25 percent for farms using its system. Co-founder Amir Khalid said the funds will be used to expand into three new countries and double the size of the engineering team by next year. The company currently serves around 4,000 farms globally.",
+    "model": "Qwen3.8 27B",
+    "summary": "Agricultural technology startup GrowSense announced Monday that it has raised 30 million dollars in a funding round led by Green Ventures. The company develops AI-powered sensor tools that predict crop yields, detect plant diseases, and reduce water usage by up to 25 percent for its approximately 4,000 global farm clients. Co-founder Amir Khalid stated that the new funds will be used to expand into three new countries and double the engineering team by next year.",
+    "latency_seconds": 0.6,
+    "error": null
+  }
+]

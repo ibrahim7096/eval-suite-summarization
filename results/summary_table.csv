@@ -1,0 +1,5 @@
+model,avg_accuracy,avg_completeness,avg_conciseness,avg_fact_coverage,length_ok_rate,avg_latency_seconds,error_rate
+GPT-OSS 120B,9.7,9.3,9.0,0.65,1.0,0.85,0.0
+GPT-OSS 20B,9.7,4.8,8.3,0.44,0.5,0.74,0.0
+Qwen3.6 27B,4.5,3.1,2.7,0.89,0.0,0.68,0.0
+Qwen3.8 27B,10.0,9.4,9.1,0.82,1.0,0.68,0.0
